@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bowlby+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+ <header>
+    <img src="img/CAI2.svg" alt="" srcset="">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sentieri.html">Sentieri e rifugi</a></li>
+                <li><a href="riserve.html">Riserve naturali</a></li>
+                <li><a href="consiglidiviaggio.html">Consigli di viaggio</a></li>
+            </ul>
+        </nav>
+<button class="hamburger" aria-label="Menu">
+  <span></span><span></span><span></span>
+</button>
+
+</header>
+    <main>
+        <section class="nomesentiero">
+            <div class="intro">
+                <a href="sentieri.html" class="no-linea">
+                <p> Sentieri e rifugi >> </p>
+            </div>
+            <div class="sentiero">
+                <p> Rifugio Villa Miraglia</p>
+            </div>
+            </a>
+        </section>
+        
+        <section class="bloccobaita">
+            <div class="testobaita">
+             <div class="nome">
+               <h1 id="nomebaita"> RIFUGIO <br> VILLA <br> MIRAGLIA</h1>
+             </div>
+             <div class="parbaita">
+                <p>Natura, Relax e cibo locale, rappresentano al meglio il Relais Villa Miraglia, che si trova a 1500 metri s.l.m immerso nel parco dei Nebrodi in un contesto unico, la faggeta più a sud d’Europa. <br> <br>
+                Dieci camere curate in ogni dettaglio e dedicate a fauna e flora del Parco, un Ristorante espressione della cucina tradizionale nebroidea. <br> <br>
+                Un’atmosfera calda e accogliente e un lusso discreto per immergervi in una favola da godervi in silenzio e relax. <br> <br>
+                Le camere Le 10 camere del Relais Villa Miraglia hanno tutte uno stile unico con elementi originali, come il soffitto con travi di legno a vista o i vecchi camini in pietra, e un perfetto equilibrio tra antico e moderno negli arredi e negli accessori. <br> <br>
+                In tutte si può godere di una meravigliosa pace e dell’esclusiva vista sulla faggeta del Parco dei Nebrodi.</p>
+             </div>
+            </div>
+            <div class="infobaita">
+                <div class="infotecbaita">
+                  <h4>Info tecniche</h4>
+                  <p> <b>Regione:</b> Sicilia <br> <b>Città:</b> Cesarò <br> <b>Indirizzo: </b> Strada Statale 289  <br> <b>Telefono: </b> 095 8834898<br> <b>Email: </b> info@relaisvillamiraglia.it <br> <b>Tappa 1: </b> 09.<br> <b>Tappa 2: </b> 05.</p>
+                </div>
+                <img id="mappabaita" src="img/mappabaita09.svg" alt="">
+            </div>
+
+            
+        </section>
+        <div class="foto">
+            <img src="img/fotobaita09.svg" alt="">
+        </div>
+        
+        <div class="bottonesuccessivo">
+               <a href="baitarifugiocitelli.html" class="successivodettagli">
+                Successivo <img src="img/Vector.svg" alt="">
+               </a>
+            </div>
+
+            <div class="bottoneprecedente">
+               <a href="baitaalcamomasseria.html" class="precedentedettagli">
+                <img src="img/Vectorprecedente.svg" alt="">
+                Precedente 
+               </a>
+            </div>
+    </main>
+  <footer>
+      <div class="griglia">
+           <img id="caifut" src="img/CAI2.svg" alt="" srcset="">
+       <div class="fut1">
+        <p>
+         <b>CONTATTI</b> <br> <br>
+          Telefono: <br> 0959798928 <br> <br> E-mail: <br> infosentirtisicilia@cai.it
+        </p>
+        </div>
+        <div class="fut2">
+          <p>
+         <b>SOCIAL</b> <br> <br>
+          Instagram: <br> @sentierisicilia_cai <br> <br> Facebook: <br> @CAI - Sentieri Sicilia
+        </p>
+        </div>
+        <div class="fut3"> 
+        <p>
+         <b>INFO</b> <br> <br>
+         Via Raimondo <br> Franchetti, 5 <br> Catania <br> 95124
+        </p>
+        </div>
+        </div>
+    </footer>
+    
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', function () {
+      navLinks.classList.toggle('show');
+      hamburger.classList.toggle('open');
+    });
+  });
+</script>
+
+    
+</body>
+</html>

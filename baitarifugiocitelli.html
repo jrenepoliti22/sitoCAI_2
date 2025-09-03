@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bowlby+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <img src="img/CAI2.svg" alt="" srcset="">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sentieri.html">Sentieri e rifugi</a></li>
+                <li><a href="riserve.html">Riserve naturali</a></li>
+                <li><a href="consiglidiviaggio.html">Consigli di viaggio</a></li>
+            </ul>
+        </nav>
+<button class="hamburger" aria-label="Menu">
+  <span></span><span></span><span></span>
+</button>
+
+</header>
+    <main>
+        <section class="nomesentiero">
+            <div class="intro">
+                <a href="sentieri.html" class="no-linea">
+                <p> Sentieri e rifugi >> </p>
+            </div>
+            <div class="sentiero">
+                <p> Rifugio Salvatore Citelli</p>
+            </div>
+            </a>
+        </section>
+        
+        <section class="bloccobaita">
+            <div class="testobaita">
+             <div class="nome">
+               <h1 id="nomebaita"> RIFUGIO <br> SALVATORE <br> CITELLI</h1>
+             </div>
+             <div class="parbaita">
+                <p>Situato sul versante nord-est dell’Etna, immerso in un suggestivo bosco di betulle, il Rifugio Salvatore Citelli è una storica struttura CAI che offre accoglienza a escursionisti e amanti della montagna. <br> <br>
+                Punto tappa ideale lungo il Sentiero Italia CAI, il rifugio dispone di servizi essenziali e di un’atmosfera autentica, perfetta per vivere l’Etna tra natura e silenzio.</p>
+             </div>
+            </div>
+            <div class="infobaita">
+                <div class="infotecbaita">
+                  <h4>Info tecniche</h4>
+                  <p> <b>Regione:</b> Sicilia <br> <b>Città:</b> Sant'Alfio <br> <b>Indirizzo: </b> Etna Nord Est - Via Mareneve <br> <b>Telefono: </b> 338 9068347<br> <b>Email: </b> info@rifugiocitelli.net <br> <b>Tappa 1: </b> 11.<br> <b>Tappa 2: </b> 12.</p>
+                </div>
+                <img id="mappabaita" src="img/mappabaita11.svg" alt="">
+            </div>
+
+            
+        </section>
+        <div class="foto">
+            <img src="img/fotobaita11.svg" alt="">
+        </div>
+        
+        <div class="bottonesuccessivo">
+               <a href="sentieri.html" class="successivodettagli">
+                Torna ai sentieri <img src="img/Vector.svg" alt="">
+               </a>
+            </div>
+
+            <div class="bottoneprecedente">
+               <a href="baitavillamiraglia.html" class="precedentedettagli">
+                <img src="img/Vectorprecedente.svg" alt="">
+                Precedente 
+               </a>
+            </div>
+    </main>
+   <footer>
+      <div class="griglia">
+           <img id="caifut" src="img/CAI2.svg" alt="" srcset="">
+       <div class="fut1">
+        <p>
+         <b>CONTATTI</b> <br> <br>
+          Telefono: <br> 0959798928 <br> <br> E-mail: <br> infosentirtisicilia@cai.it
+        </p>
+        </div>
+        <div class="fut2">
+          <p>
+         <b>SOCIAL</b> <br> <br>
+          Instagram: <br> @sentierisicilia_cai <br> <br> Facebook: <br> @CAI - Sentieri Sicilia
+        </p>
+        </div>
+        <div class="fut3"> 
+        <p>
+         <b>INFO</b> <br> <br>
+         Via Raimondo <br> Franchetti, 5 <br> Catania <br> 95124
+        </p>
+        </div>
+        </div>
+    </footer>
+    <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', function () {
+      navLinks.classList.toggle('show');
+      hamburger.classList.toggle('open');
+    });
+  });
+</script>
+
+
+    
+</body>
+</html>

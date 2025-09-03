@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bowlby+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <img src="img/CAI2.svg" alt="" srcset="">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sentieri.html">Sentieri e rifugi</a></li>
+                <li><a href="riserve.html">Riserve naturali</a></li>
+                <li><a href="consiglidiviaggio.html">Consigli di viaggio</a></li>
+            </ul>
+        </nav>
+<button class="hamburger" aria-label="Menu">
+  <span></span><span></span><span></span>
+</button>
+
+</header>
+    <main>
+        <section class="nomesentiero">
+            <div class="intro">
+                <a href="sentieri.html" class="no-linea">
+                <p> Sentieri e rifugi >> </p>
+            </div>
+            <div class="sentiero">
+                <p> La casa tra mare e natura</p>
+            </div>
+            </a>
+        </section>
+        
+        <section class="bloccobaita">
+            <div class="testobaita">
+             <div class="nome">
+               <h1 id="nomebaita"> LA CASA <br> TRA MARE <br> E NATURA</h1>
+             </div>
+             <div class="parbaita">
+                <p>Soggiorna in una casa immersa nella natura della Riserva di Monte Cofano, a pochi passi dal mare cristallino di Cornino (150 m). Qui sarai accolto come un ospite, non solo un turista. La veranda offre una vista mozzafiato su Erice, le Isole Egadi e tramonti indimenticabili sul mare. <br> <br>
+                La casa è su due livelli: al piano terra soggiorno con divano letto, cucina attrezzata e bagno; al primo piano camera matrimoniale, cameretta con letto a castello, cameretta con divano letto e secondo bagno. Inclusi: biancheria, climatizzatori, lavatrice, wi-fi, utensili da cucina. <br> <br>
+                Parcheggio gratuito davanti casa e posizione strategica per raggiungere le principali mete turistiche: spiaggia, grotta Mangiapane e falesia a piedi; San Vito Lo Capo (12 km), Erice (13 km), Riserva dello Zingaro e Segesta (30 km), Marsala e Selinunte (50 km), Palermo (90 km).</p>
+             </div>
+            </div>
+            <div class="infobaita">
+                <div class="infotecbaita">
+                  <h4>Info tecniche</h4>
+                  <p> <b>Regione:</b> Sicilia <br> <b>Città:</b> Custonaci <br> <b>Indirizzo: </b> Via San Remo  <br> <b>Telefono: </b> 333 2455100<br> <b>Email: </b> bagliocantarre@gmail.com <br> <b>Tappa 1: </b> 02.<br> <b>Tappa 2: </b> 03.</p>
+                </div>
+                <img id="mappabaita" src="img/mappabaita02.svg" alt="">
+            </div>
+
+            
+        </section>
+        <div class="foto">
+            <img src="img/fotobaita02.svg" alt="">
+        </div>
+        
+        <div class="bottonesuccessivo">
+               <a href="baitaalcamomasseria.html" class="successivodettagli">
+                Successivo <img src="img/Vector.svg" alt="">
+               </a>
+            </div>
+
+            <div class="bottoneprecedente">
+               <a href="baitatrapanierice.html" class="precedentedettagli">
+                <img src="img/Vectorprecedente.svg" alt="">
+                Precedente 
+               </a>
+            </div>
+    </main>
+  <footer>
+      <div class="griglia">
+           <img id="caifut" src="img/CAI2.svg" alt="" srcset="">
+       <div class="fut1">
+        <p>
+         <b>CONTATTI</b> <br> <br>
+          Telefono: <br> 0959798928 <br> <br> E-mail: <br> infosentirtisicilia@cai.it
+        </p>
+        </div>
+        <div class="fut2">
+          <p>
+         <b>SOCIAL</b> <br> <br>
+          Instagram: <br> @sentierisicilia_cai <br> <br> Facebook: <br> @CAI - Sentieri Sicilia
+        </p>
+        </div>
+        <div class="fut3"> 
+        <p>
+         <b>INFO</b> <br> <br>
+         Via Raimondo <br> Franchetti, 5 <br> Catania <br> 95124
+        </p>
+        </div>
+        </div>
+    </footer>
+    
+    <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', function () {
+      navLinks.classList.toggle('show');
+      hamburger.classList.toggle('open');
+    });
+  });
+</script>
+
+
+    
+</body>
+</html>
